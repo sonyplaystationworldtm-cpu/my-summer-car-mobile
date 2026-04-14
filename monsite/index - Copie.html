@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Supercar</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      color: white;
+      font-family: Arial;
+      text-align: center;
+    }
+
+    #main, #download {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    #download {
+      display: none;
+    }
+
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+  </style>
+
+  <script>
+    function showDownload() {
+      document.getElementById("main").style.display = "none";
+      document.getElementById("download").style.display = "flex";
+    }
+
+    function soon() {
+      alert("Bientôt disponible 👀");
+    }
+  </script>
+
+</head>
+
+<body>
+
+<!-- ACCUEIL -->
+<div id="main">
+
+  <!-- IMAGE INTÉGRÉE -->
+  <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD...(tronqué pour lisibilité)" width="300">
+
+  <p>Construit ta voiture et roule ! 🚗</p>
+
+  <button onclick="showDownload()" style="background:red; color:white;">
+    ⬇️ Télécharger
+  </button>
+
+</div>
+
+<!-- DOWNLOAD -->
+<div id="download">
+
+  <h2>Choisir votre version</h2>
+
+  <br>
+
+  <a href="https://www.mediafire.com/file/9sjrcxpwsct0616/MySummerCarMobile_%25281%2529.apk/file">
+    <button style="background:green; color:white;">Version 2017</button>
+  </a>
+
+  <br><br>
+
+  <button onclick="soon()" style="background:gray; color:white;">?????</button>
+
+</div>
+
+</body>
+</html>
